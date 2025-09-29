@@ -82,6 +82,29 @@ footer {
   transform: scale(1.2);
 }
 
+.floating-logo {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  width: 100px;
+  height: 100px;
+}
+
+.floating-logo img {
+  width: 200%;
+  height: auto;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
 
    </style>
 </head>
@@ -100,6 +123,9 @@ footer {
         </ul>
       </nav>
     </div>
+    <div class="floating-logo">
+    <img src="images/logo-white.png" alt="Anuj Shakya Logo">
+  </div>
   </header>
 
   <section id="about" class="container">
@@ -131,6 +157,10 @@ footer {
       <ul>
         <li>Supported Linux systems (EL7/EL8), VMware, and automation tools (Salt, Bash, Python)</li>
         <li>Provided global Level 1 & 2 support via Jira and managed Kandji MDM</li>
+        <li>Maintained, and troubleshot Linux (EL7/EL8, Ubuntu) with log, performance, and configuration management.</li>
+        <li>Automated tasks with Bash, Python, PowerShell, and SaltStack to boost efficiency.</li>
+        <li>Managed Kandji MDM for macOS, improving compliance and standardizing configurations.</li>
+
       </ul>
     </div>
 
@@ -139,6 +169,7 @@ footer {
       <p><em>Feb 2024 – Aug 2024 | Brookvale, Australia</em></p>
       <ul>
         <li>Supervised inventory & trained staff, reducing waste by 10%</li>
+        <li>Trained and mentored team members on handling and storage procedures to maintain quality</li>
       </ul>
     </div>
 
@@ -147,6 +178,7 @@ footer {
       <p><em>Jul 2023 – Sep 2023 | Ultimo, Australia</em></p>
       <ul>
         <li>Aligned security policies with ISO 27001, reducing incidents by 15%</li>
+        <li>Identified vulnerabilities and analyzed threats to assess risk.</li>
       </ul>
     </div>
 
@@ -155,6 +187,8 @@ footer {
       <p><em>Mar 2022 – Jul 2023 | Parramatta, Australia</em></p>
       <ul>
         <li>Resolved 80% of IT issues within 24 hours and cut downtime by 50%</li>
+        <li>Delivered Level 1 support for hardware, software, network, Windows 10/11, Active Directory, and Office 365.</li>
+        <li>Supported Office 365 users with email setups, Outlook troubleshooting, and application issues.</li>
       </ul>
     </div>
 
@@ -162,7 +196,9 @@ footer {
       <h3>Software Developer – Diagonal Technology</h3>
       <p><em>Jun 2019 – Dec 2021 | Kathmandu, Nepal</em></p>
       <ul>
-        <li>Developed CRM and web apps using React, Node.js, PHP, and MySQL</li>
+        <li>Developed web applications using React, Node.js, PHP, and MySQL, delivering user-friendly solutions tailored to client needs.</li>	
+        <li>Optimized database queries and backend processes.</li>
+        <li>Delivered a custom CRM solution, improving client reporting accuracy and streamlining customer data management. </li>
       </ul>
     </div>
   </section>
@@ -182,6 +218,9 @@ footer {
     <div class="badges">
       <img src="images/aws.png" alt="AWS" title="Amazon Web Services" />
       <img src="images/azure.png" alt="Azure" title="Microsoft Azure AZ-900" />
+      <img src="images/win11.png" alt="Windows Troubleshoot" title="Windows 11 Troubleshoot" />
+      <img src="images/threat-landscape.png" alt="Fortinet Threat Landscape" title="Fortinet threat-landscape" />
+      <img src="images/fortinet-certified-fundamentals-cybersecurity.png" alt="Fortinet cybersecurity fundamentals" title="Fortinet cybersecurity fundamentals" />
       <a href="https://github.com/Anuzshakya007" ><img src="images/git.png" alt="Git" title="Git Version Control" /></a>
     </div>
   </section>
